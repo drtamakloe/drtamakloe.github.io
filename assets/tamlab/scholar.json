@@ -1,8 +1,8 @@
 {
  "source": "Google Scholar",
  "profile": "https://scholar.google.com/citations?user=2V3gP2EAAAAJ",
- "updated": "2026-11-23",
- "citations": 1582,
+ "updated": "2026-11-30",
+ "citations": 1594,
  "hIndex": 22,
  "i10Index": 37,
  "publications": [
@@ -14,7 +14,7 @@
   {
    "title": "Fatal pedestrian crashes at intersections: Trend mining using association rules",
    "year": "2021",
-   "citations": 114
+   "citations": 115
   },
   {
    "title": "Factors affecting motorcycle crash casualty severity at signalized and non-signalized intersections in Ghana: Insights from a data mining and binary logit regression approach",
@@ -29,7 +29,7 @@
   {
    "title": "Discovering insightful rules among truck crash characteristics using apriori algorithm",
    "year": "2020",
-   "citations": 80
+   "citations": 81
   },
   {
    "title": "A copula-based approach for jointly modeling crash severity and number of vehicles involved in express bus crashes on expressways considering temporal stability of data",
@@ -37,13 +37,13 @@
    "citations": 70
   },
   {
-   "title": "Investigating factors affecting bus/minibus accident severity in a developing country for different subgroup datasets characterised by time, pavement, and light conditions",
-   "year": "2021",
-   "citations": 61
-  },
-  {
    "title": "Exploring the topological characteristics of complex public transportation networks: Focus on variations in both single and integrated systems in the Seoul Metropolitan Area",
    "year": "2019",
+   "citations": 62
+  },
+  {
+   "title": "Investigating factors affecting bus/minibus accident severity in a developing country for different subgroup datasets characterised by time, pavement, and light conditions",
+   "year": "2021",
    "citations": 61
   },
   {
@@ -54,7 +54,7 @@
   {
    "title": "Exploring fatal/severe pedestrian injury crash frequency at school zone crash hotspots: using interpretable machine learning to assess the micro-level street environment",
    "year": "2024",
-   "citations": 48
+   "citations": 50
   },
   {
    "title": "A comprehensive analysis of multi-vehicle crashes on expressways: a double hurdle approach",
@@ -84,7 +84,7 @@
   {
    "title": "Examining urban delivery service user profiles and determinants of drone delivery adoption in Ghana considering usage before and after the COVID-19 pandemic",
    "year": "2024",
-   "citations": 30
+   "citations": 33
   },
   {
    "title": "Assessing the efficiency of integrated public transit stations based on the concept of transit-oriented development",
@@ -92,14 +92,14 @@
    "citations": 30
   },
   {
-   "title": "Factors associated with driver injury severity of motor vehicle crashes on sealed and unsealed pavements: Random parameter model with heterogeneity in means and variances",
+   "title": "Bicyclist injury severity classification using a random parameter logit model",
    "year": "2023",
    "citations": 29
   },
   {
-   "title": "Bicyclist injury severity classification using a random parameter logit model",
+   "title": "Factors associated with driver injury severity of motor vehicle crashes on sealed and unsealed pavements: Random parameter model with heterogeneity in means and variances",
    "year": "2023",
-   "citations": 28
+   "citations": 29
   },
   {
    "title": "Spatial instability of crash prediction models: A case of scooter crashes",
@@ -139,7 +139,7 @@
   {
    "title": "Automated and explainable artificial intelligence to enhance prediction of pedestrian injury severity",
    "year": "2025",
-   "citations": 18
+   "citations": 19
   },
   {
    "title": "Critical risk factors associated with fatal/severe crash outcomes in personal mobility device rider at-fault crashes: A two-step inter-cluster rule mining technique",
@@ -152,14 +152,14 @@
    "citations": 18
   },
   {
-   "title": "Two-stage double bootstrap data envelopment analysis for efficiency evaluation of shared-bicycle stations in urban cities",
-   "year": "2020",
+   "title": "Pattern recognition in crash clusters involving vehicles with advanced driving technologies",
+   "year": "2025",
    "citations": 17
   },
   {
-   "title": "Pattern recognition in crash clusters involving vehicles with advanced driving technologies",
-   "year": "2025",
-   "citations": 16
+   "title": "Two-stage double bootstrap data envelopment analysis for efficiency evaluation of shared-bicycle stations in urban cities",
+   "year": "2020",
+   "citations": 17
   },
   {
    "title": "Analyzing the time-varying patterns of contributing factors in work zone-related crashes",
@@ -247,6 +247,11 @@
    "citations": 2
   },
   {
+   "title": "Factors associated with incentive-prioritizing electric vehicle buyers",
+   "year": "2026",
+   "citations": 2
+  },
+  {
    "title": "Fatal distracted driving pedestrian-involved crashes in Ghana: Exploring cluster-specific factor associations using cluster correspondence analysis",
    "year": "2026",
    "citations": 1
@@ -258,11 +263,6 @@
   },
   {
    "title": "Temporal dynamics in barrier-involved crashes: Determining shifts in driving behavior and injury risk across multi-year periods",
-   "year": "2026",
-   "citations": 1
-  },
-  {
-   "title": "Factors associated with incentive-prioritizing electric vehicle buyers",
    "year": "2026",
    "citations": 1
   },
